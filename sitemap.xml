@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hi.aeiou.now/</loc>
-    <lastmod>2026-12-04T09:26:57.337Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -170,19 +170,19 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topics/today/</loc>
-    <lastmod>2026-11-29T00:10:28.052Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/topics/nearby/</loc>
-    <lastmod>2026-11-29T00:10:28.052Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/topics/events/</loc>
-    <lastmod>2026-11-29T00:10:28.052Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,37 +422,37 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/24h/</loc>
-    <lastmod>2026-11-29T00:10:28.052Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/72h/</loc>
-    <lastmod>2026-11-29T05:10:21.311Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/7d/</loc>
-    <lastmod>2026-11-29T05:10:21.311Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/1m/</loc>
-    <lastmod>2026-11-29T05:10:21.311Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/3m/</loc>
-    <lastmod>2026-11-29T05:10:21.311Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hi.aeiou.now/rankings/1y/</loc>
-    <lastmod>2026-11-29T05:10:21.311Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -848,7 +848,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/exam-season/</loc>
-    <lastmod>2026-11-16T03:11:32.790Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -918,7 +918,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/year-end-bonus/</loc>
-    <lastmod>2026-09-27T06:54:13.404Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1350,7 +1350,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/environment-days/</loc>
-    <lastmod>2026-09-27T06:54:13.404Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1378,7 +1378,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/environment-days/in/</loc>
-    <lastmod>2026-09-27T06:54:13.404Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1540,7 +1540,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/shopping-festivals/</loc>
-    <lastmod>2026-11-28T05:12:08.036Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1586,7 +1586,7 @@
   </url>
   <url>
     <loc>https://hi.aeiou.now/topic/shopping-festivals/us/</loc>
-    <lastmod>2026-11-28T05:12:08.036Z</lastmod>
+    <lastmod>2026-12-04T09:44:03.417Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
