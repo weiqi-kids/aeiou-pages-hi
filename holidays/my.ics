@@ -3,11 +3,12 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:मलेशिया
-X-WR-CALDESC:2026 में मलेशिया में 16 सार्
- वजनिक अवकाश हैं। 2027 में मलेश
- िया में 15 सार्वजनिक अवकाश है
- ं। 2028 में मलेशिया में 13 सार्व
- जनिक अवकाश हैं।
+X-WR-CALDESC:2026 में मलेशिया में सार्व
+ जनिक अवकाश के कुल 18 दिन हैं। 20
+ 27 में मलेशिया में सार्वजनिक 
+ अवकाश के कुल 17 दिन हैं। 2028 में 
+ मलेशिया में सार्वजनिक अवका
+ श के कुल 15 दिन हैं।
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

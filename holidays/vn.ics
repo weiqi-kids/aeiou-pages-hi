@@ -3,11 +3,12 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:वियतनाम
-X-WR-CALDESC:2026 में वियतनाम में 9 सार्
- वजनिक अवकाश हैं। 2027 में वियत
- नाम में 9 सार्वजनिक अवकाश है
- ं। 2028 में वियतनाम में 9 सार्वज
- निक अवकाश हैं।
+X-WR-CALDESC:2026 में वियतनाम में सार्व
+ जनिक अवकाश के कुल 13 दिन हैं। 20
+ 27 में वियतनाम में सार्वजनिक 
+ अवकाश के कुल 15 दिन हैं। 2028 में 
+ वियतनाम में सार्वजनिक अवका
+ श के कुल 13 दिन हैं।
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

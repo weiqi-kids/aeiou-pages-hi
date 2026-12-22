@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:ताइवान 2028
-X-WR-CALDESC:2028 में ताइवान में 15 सार्व
- जनिक अवकाश हैं।
+X-WR-CALDESC:2028 में ताइवान में सार्वज
+ निक अवकाश के कुल 16 दिन हैं।
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

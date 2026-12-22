@@ -3,11 +3,12 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:ताइवान
-X-WR-CALDESC:2026 में ताइवान में 20 सार्व
- जनिक अवकाश हैं। 2027 में ताइवा
- न में 21 सार्वजनिक अवकाश हैं। 
- 2028 में ताइवान में 15 सार्वजनिक
-  अवकाश हैं।
+X-WR-CALDESC:2026 में ताइवान में सार्वज
+ निक अवकाश के कुल 22 दिन हैं। 2027 
+ में ताइवान में सार्वजनिक अव
+ काश के कुल 24 दिन हैं। 2028 में ता
+ इवान में सार्वजनिक अवकाश के 
+ कुल 16 दिन हैं।
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT

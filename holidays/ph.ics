@@ -3,11 +3,12 @@ VERSION:2.0
 PRODID:-//aeiou.now//Annual holiday calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:फ़िलिपींस
-X-WR-CALDESC:2026 में फ़िलिपींस में 12 सा
- र्वजनिक अवकाश हैं। 2027 में फ़
- िलिपींस में 12 सार्वजनिक अवक
- ाश हैं। 2028 में फ़िलिपींस में 1
- 2 सार्वजनिक अवकाश हैं।
+X-WR-CALDESC:2026 में फ़िलिपींस में सार
+ ्वजनिक अवकाश के कुल 12 दिन हैं
+ । 2027 में फ़िलिपींस में सार्व
+ जनिक अवकाश के कुल 12 दिन हैं। 20
+ 28 में फ़िलिपींस में सार्वजन
+ िक अवकाश के कुल 12 दिन हैं।
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
